@@ -53,20 +53,39 @@ Shared learning resources are counted once in these totals.
 
 ## Key Features
 
-- Interactive learning dashboards
-- Structured, course-specific learning paths
-- Technical diagrams and interactive glossary definitions
-- Simulated Linux and networking terminals
-- Packet-capture analysis
-- Guided practical exercises
-- Realistic troubleshooting scenarios
-- Deterministic practice question generation
-- Course-specific examinations and assessment history
-- Interview preparation
-- Persistent local learner data
-- Optional Rocky Linux VM exercise
-- Backup and rollback protection
+## Platform Showcase
 
+### Four-Course Learning Directory
+
+All four infrastructure training courses available through one unified platform.
+
+![Learning Tracks](./isl-learning-tracks.png)
+
+### Student Learning Dashboard
+
+Course-specific learning paths, progress tracking and topic mastery.
+
+![Learning Dashboard](./isl-learning-dashboard.png.jpg)
+
+### Interactive Technical Lessons
+
+Technical diagrams, interactive glossary definitions and worked examples.
+
+![Interactive Lesson](./isl-interactive-lesson.png)
+
+### Network Troubleshooting Terminal
+
+Simulated incident management, Linux commands and packet-capture analysis.
+
+![Terminal Troubleshooting](./isl-terminal-troubleshooting.png)
+
+### Guided Practical Labs
+
+Scenario-based exercises featuring realistic work orders, safety procedures and technical decision-making.
+
+![Guided Fibre Lab](./isl-guided-fibre-lab.png)
+
+---
 ## Technology Stack
 
 | Technology | Purpose |
